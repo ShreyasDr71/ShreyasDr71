@@ -37,32 +37,32 @@
   <tr>
     <td align="center" width="65">
       <a href="#macropower-tech">
-        <img src="https://techstack-generator.vercel.app/python-icon.svg" alt="Python" width="45" height="45" />
+        <img src="https://skillicons.dev/icons?i=py" alt="Python" width="45" height="45" />
       </a>
       <br>Python
     </td>
     <td align="center" width="65">
-        <img src="https://techstack-generator.vercel.app/js-icon.svg" alt="JavaScript" width="45" height="45" />
+        <img src="https://skillicons.dev/icons?i=js" alt="JavaScript" width="45" height="45" />
       <br>Javascript
     </td>
     <td align="center" width="65">
-        <img src="https://techstack-generator.vercel.app/cpp-icon.svg" alt="C++" width="45" height="45" />
+        <img src="https://skillicons.dev/icons?i=cpp" alt="C++" width="45" height="45" />
       <br>C++
     </td>
     <td align="center" width="65">
-        <img src="https://techstack-generator.vercel.app/django-icon.svg" alt="Django" width="45" height="45" />
+        <img src="https://skillicons.dev/icons?i=django" alt="Django" width="45" height="45" />
       <br>Django
     </td>
     <td align="center" width="65">
-        <img src="https://techstack-generator.vercel.app/restapi-icon.svg" alt="Rest API" width="45" height="45" />
+        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/openapi/openapi-original.svg" alt="Rest API" width="45" height="45" />
       <br>Rest API
     </td>
     <td align="center" width="65">
-        <img src="https://techstack-generator.vercel.app/docker-icon.svg" alt="Docker" width="45" height="45" />
+        <img src="https://skillicons.dev/icons?i=docker" alt="Docker" width="45" height="45" />
       <br>Docker
     </td>
     <td align="center" width="65">
-        <img src="https://techstack-generator.vercel.app/nginx-icon.svg" alt="Nginx" width="40" height="40" />
+        <img src="https://skillicons.dev/icons?i=nginx" alt="Nginx" width="40" height="40" />
       <br>Nginx
     </td>
   </tr>
@@ -175,7 +175,7 @@ You can find my writeups in the Social Links section.Feel free to reach out to m
 
 
 <div align="center">
-  <img src="https://readmeshreyas-deployment.vercel.app/api/top-langs/?username=ShreyasDr71&layout=compact&theme=tokyonight&langs_count=10&&card_width=400" alt="Most Used Languages" />
+  <img src="./assets/top-langs.svg" alt="Most Used Languages" />
 </div>
 
 
