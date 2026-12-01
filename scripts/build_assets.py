@@ -1,24 +1,36 @@
 """Build the animated SVG assets used in README.md.
 
 Run: python scripts/build_assets.py
-Outputs: assets/icons/*.svg (floating icons), assets/marquee.svg, assets/divider.svg
+Outputs: assets/icons/*.svg (animated tech-stack icons) and assets/divider.svg
+
+Icons come from two sources and share one animation style (outline draws itself, then fills):
+  * qkrdmstlr3/techstack-generator (MIT): vendored as-is
+  * Simple Icons (CC0): same draw-and-fill animation applied here for logos the pack lacks
 """
 import os
 import re
 import urllib.request
 
 ROOT = os.path.join(os.path.dirname(__file__), "..", "assets")
-OPENAPI = "https://raw.githubusercontent.com/devicons/devicon/master/icons/openapi/openapi-original.svg"
+TSG = "https://raw.githubusercontent.com/qkrdmstlr3/techstack-generator/master/static/{}-icon.svg"
+SIMPLE = "https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/{}.svg"
 
-# (file name, skillicons id or None for a custom source)
-ICONS = [
-    ("python", "py"), ("javascript", "js"), ("cpp", "cpp"), ("django", "django"),
-    ("restapi", None), ("docker", "docker"), ("nginx", "nginx"),
-    ("bash", "bash"), ("html", "html"), ("css", "css"), ("postgres", "postgres"),
-    ("fastapi", "fastapi"), ("flask", "flask"), ("mysql", "mysql"),
-]
+# output name -> techstack-generator icon name
+VENDORED = {
+    "python": "python", "javascript": "js", "cpp": "cpp", "django": "django",
+    "restapi": "restapi", "docker": "docker", "nginx": "nginx", "mysql": "mysql",
+}
+# output name -> (simple-icons slug, brand colour)
+GENERATED = {
+    "bash": ("gnubash", "#4EAA25"),
+    "html": ("html5", "#E34F26"),
+    "css": ("css3", "#1572B6"),
+    "postgres": ("postgresql", "#4169E1"),
+    "fastapi": ("fastapi", "#009688"),
+    "flask": ("flask", "#8B949E"),  # Flask's black logo would vanish on dark mode
+}
 ACCENT = "#ABF8FE"  # matches the typing SVG colour
-REDUCED = "@media (prefers-reduced-motion: reduce){*{animation:none!important}}"
+REDUCED = "@media (prefers-reduced-motion: reduce){*{animation:none!important;fill:currentColor}}"
 
 
 def fetch(url):
@@ -27,56 +39,19 @@ def fetch(url):
         return r.read().decode("utf-8")
 
 
-def inner_svg(name, sid):
-    """Return a 256x256 <svg> fragment for an icon, with ids made unique."""
-    if sid:
-        src = fetch(f"https://skillicons.dev/icons?i={sid}")
-        frag = re.search(r"<g transform=\"translate\(0, 0\)\">\s*(<svg.*?</svg>)\s*</g>", src, re.S).group(1)
-    else:  # devicon OpenAPI logo placed on a skillicons-style tile
-        logo = re.sub(r"<\?xml.*?\?>", "", fetch(OPENAPI)).strip()
-        logo = re.sub(r"<svg", '<svg x="48" y="48" width="160" height="160"', logo, count=1)
-        frag = ('<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">'
-                f'<rect width="256" height="256" rx="60" fill="#242938"/>{logo}</svg>')
-    ids = set(re.findall(r'id="([^"]+)"', frag))
-    for i in ids:
-        frag = frag.replace(f'id="{i}"', f'id="{name}-{i}"')
-        frag = frag.replace(f"url(#{i})", f"url(#{name}-{i})")
-        frag = frag.replace(f'href="#{i}"', f'href="#{name}-{i}"')
-    return frag
-
-
-def floating_icon(frag, delay):
-    # 256 icon inside a 288 canvas so the bob never clips
+def draw_fill_icon(slug, color):
+    """Simple Icons logo animated like techstack-generator: trace outline, then fill, loop 5s."""
+    d = re.search(r'<path d="([^"]+)"', fetch(SIMPLE.format(slug))).group(1)
     return (
-        '<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" '
-        'width="288" height="288" viewBox="0 0 288 288">'
-        f"<style>.f{{animation:f 4s ease-in-out {delay:.2f}s infinite}}"
-        "@keyframes f{0%,100%{transform:translateY(6px)}50%{transform:translateY(-6px)}}"
+        f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="-2 -2 28 28" color="{color}">'
+        "<style>"
+        "@keyframes draw{0%{stroke-dasharray:0 100;fill:transparent}"
+        "50%{stroke-dasharray:100 100;fill:transparent}"
+        f"75%,100%{{stroke-dasharray:100 100;fill:{color}}}}}"
+        f"path{{fill:transparent;stroke:{color};stroke-width:.3px;"
+        "animation:draw 5s linear infinite}"
         f"{REDUCED}</style>"
-        f'<g class="f"><g transform="translate(16 16)">{frag}</g></g></svg>\n'
-    )
-
-
-def marquee(frags):
-    size, gap = 48, 20
-    step = size + gap
-    span = step * len(frags)
-    w, h = 820, 72
-    items = []
-    for copy in range(2):
-        for i, frag in enumerate(frags):
-            x = copy * span + i * step
-            items.append(f'<g transform="translate({x} 12) scale({size / 256})">{frag}</g>')
-    return (
-        '<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" '
-        f'width="{w}" height="{h}" viewBox="0 0 {w} {h}">'
-        f"<style>.m{{animation:m 40s linear infinite}}"
-        f"@keyframes m{{from{{transform:translateX(0)}}to{{transform:translateX(-{span}px)}}}}{REDUCED}</style>"
-        '<defs><linearGradient id="fade" x1="0" x2="1">'
-        '<stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".12" stop-color="#fff"/>'
-        '<stop offset=".88" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>'
-        f'</linearGradient><mask id="mask"><rect width="{w}" height="{h}" fill="url(#fade)"/></mask></defs>'
-        f'<g mask="url(#mask)"><g class="m">{"".join(items)}</g></g></svg>\n'
+        f'<path pathLength="100" d="{d}"/></svg>\n'
     )
 
 
@@ -85,7 +60,8 @@ def divider():
     return (
         f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="6" viewBox="0 0 {w} 6">'
         "<style>.s{animation:s 6s ease-in-out infinite}"
-        f"@keyframes s{{0%{{transform:translateX(-240px)}}100%{{transform:translateX({w}px)}}}}{REDUCED}</style>"
+        f"@keyframes s{{0%{{transform:translateX(-240px)}}100%{{transform:translateX({w}px)}}}}"
+        "@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style>"
         '<defs><linearGradient id="g" x1="0" x2="1">'
         f'<stop offset="0" stop-color="{ACCENT}" stop-opacity="0"/>'
         f'<stop offset=".5" stop-color="{ACCENT}"/>'
@@ -102,16 +78,13 @@ def write(path, text):
 
 
 def main():
-    frags = []
-    for n, (name, sid) in enumerate(ICONS):
-        frag = inner_svg(name, sid)
-        frags.append(frag)
-        write(os.path.join(ROOT, "icons", f"{name}.svg"), floating_icon(frag, -n * 0.55))
-    # marquee needs its own id namespace so it doesn't collide with itself across the two copies
-    mfrags = [inner_svg(f"m-{name}", sid) for name, sid in ICONS]
-    write(os.path.join(ROOT, "marquee.svg"), marquee(mfrags))
+    icons = os.path.join(ROOT, "icons")
+    for name, src in VENDORED.items():
+        write(os.path.join(icons, f"{name}.svg"), fetch(TSG.format(src)))
+    for name, (slug, color) in GENERATED.items():
+        write(os.path.join(icons, f"{name}.svg"), draw_fill_icon(slug, color))
     write(os.path.join(ROOT, "divider.svg"), divider())
-    print("built", len(frags), "icons, marquee.svg, divider.svg")
+    print(f"built {len(VENDORED) + len(GENERATED)} icons and divider.svg")
 
 
 if __name__ == "__main__":

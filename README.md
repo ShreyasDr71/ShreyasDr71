@@ -27,6 +27,7 @@
 </table>
 
 <img src="./assets/divider.svg" width="100%" alt="" />
+
 <!-- TECH STACK TABLE -->
 ###  I am proficient at :
 
@@ -36,62 +37,62 @@
   <tr>
     <td align="center" width="65">
       <a href="#macropower-tech">
-        <img src="./assets/icons/python.svg" alt="Python" width="44" height="44" />
+        <img src="./assets/icons/python.svg" alt="Python" width="45" height="45" />
       </a>
       <br>Python
     </td>
     <td align="center" width="65">
-        <img src="./assets/icons/javascript.svg" alt="JavaScript" width="44" height="44" />
+        <img src="./assets/icons/javascript.svg" alt="JavaScript" width="45" height="45" />
       <br>Javascript
     </td>
     <td align="center" width="65">
-        <img src="./assets/icons/cpp.svg" alt="C++" width="44" height="44" />
+        <img src="./assets/icons/cpp.svg" alt="C++" width="45" height="45" />
       <br>C++
     </td>
     <td align="center" width="65">
-        <img src="./assets/icons/django.svg" alt="Django" width="44" height="44" />
+        <img src="./assets/icons/django.svg" alt="Django" width="45" height="45" />
       <br>Django
     </td>
     <td align="center" width="65">
-        <img src="./assets/icons/restapi.svg" alt="Rest API" width="44" height="44" />
+        <img src="./assets/icons/restapi.svg" alt="Rest API" width="45" height="45" />
       <br>Rest API
     </td>
     <td align="center" width="65">
-        <img src="./assets/icons/docker.svg" alt="Docker" width="44" height="44" />
+        <img src="./assets/icons/docker.svg" alt="Docker" width="45" height="45" />
       <br>Docker
     </td>
     <td align="center" width="65">
-        <img src="./assets/icons/nginx.svg" alt="Nginx" width="44" height="44" />
+        <img src="./assets/icons/nginx.svg" alt="Nginx" width="45" height="45" />
       <br>Nginx
     </td>
   </tr>
   <tr>
     <td align="center" width="65">
-        <img src="./assets/icons/bash.svg" alt="Bash" width="44" height="44" />
+        <img src="./assets/icons/bash.svg" alt="Bash" width="45" height="45" />
       <br>Bash
     </td>
     <td align="center" width="65">
-        <img src="./assets/icons/html.svg" alt="HTML" width="44" height="44" />
+        <img src="./assets/icons/html.svg" alt="HTML" width="45" height="45" />
       <br>HTML
     </td>
     <td align="center" width="65">
-        <img src="./assets/icons/css.svg" alt="CSS" width="44" height="44" />
+        <img src="./assets/icons/css.svg" alt="CSS" width="45" height="45" />
       <br>CSS
     </td>
     <td align="center" width="65">
-        <img src="./assets/icons/postgres.svg" alt="PostgreSQL" width="44" height="44" />
+        <img src="./assets/icons/postgres.svg" alt="PostgreSQL" width="45" height="45" />
       <br>PostgreSQL
     </td>
     <td align="center" width="65">
-        <img src="./assets/icons/fastapi.svg" alt="FastAPI" width="44" height="44" />
+        <img src="./assets/icons/fastapi.svg" alt="FastAPI" width="45" height="45" />
       <br>FastAPI
     </td>
     <td align="center" width="65">
-        <img src="./assets/icons/flask.svg" alt="Flask" width="44" height="44" />
+        <img src="./assets/icons/flask.svg" alt="Flask" width="45" height="45" />
       <br>Flask
     </td>
     <td align="center" width="65">
-        <img src="./assets/icons/mysql.svg" alt="SQL" width="44" height="44" />
+        <img src="./assets/icons/mysql.svg" alt="SQL" width="45" height="45" />
       <br>SQL
     </td>
   </tr>
@@ -100,6 +101,7 @@
 </div>
 
 <img src="./assets/divider.svg" width="100%" alt="" />
+
 <!-- HTB + THM BADGES + LEETCODE STACKED -->
 ## 🌐 My Activity on Other Platforms
 
@@ -123,6 +125,7 @@
 </div>
 
 <img src="./assets/divider.svg" width="100%" alt="" />
+
 <!-- ABOUT ME -->
 ## About Me
 
@@ -150,6 +153,7 @@ You can find my writeups in the Social Links section.Feel free to reach out to m
 
 
 <img src="./assets/divider.svg" width="100%" alt="" />
+
 <!-- SOCIAL LINKS -->
 ## Social Links
 
@@ -165,19 +169,11 @@ You can find my writeups in the Social Links section.Feel free to reach out to m
 </div>
 
 <img src="./assets/divider.svg" width="100%" alt="" />
+
 <!-- GITHUB ACTIVITY -->
 <!-- MOST USED LANGUAGES -->
 
 
 <div align="center">
   <img src="./assets/top-langs.svg" alt="Most Used Languages" />
-</div>
-
-
-
-
-<img src="./assets/divider.svg" width="100%" alt="" />
-<!-- TECH MARQUEE -->
-<div align="center">
-  <img src="./assets/marquee.svg" alt="Tech stack" width="100%" />
 </div>
