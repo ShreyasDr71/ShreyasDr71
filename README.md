@@ -26,8 +26,7 @@
   </tr>
 </table>
 
----
-
+<img src="./assets/divider.svg" width="100%" alt="" />
 <!-- TECH STACK TABLE -->
 ###  I am proficient at :
 
@@ -37,62 +36,62 @@
   <tr>
     <td align="center" width="65">
       <a href="#macropower-tech">
-        <img src="https://skillicons.dev/icons?i=py" alt="Python" width="45" height="45" />
+        <img src="./assets/icons/python.svg" alt="Python" width="44" height="44" />
       </a>
       <br>Python
     </td>
     <td align="center" width="65">
-        <img src="https://skillicons.dev/icons?i=js" alt="JavaScript" width="45" height="45" />
+        <img src="./assets/icons/javascript.svg" alt="JavaScript" width="44" height="44" />
       <br>Javascript
     </td>
     <td align="center" width="65">
-        <img src="https://skillicons.dev/icons?i=cpp" alt="C++" width="45" height="45" />
+        <img src="./assets/icons/cpp.svg" alt="C++" width="44" height="44" />
       <br>C++
     </td>
     <td align="center" width="65">
-        <img src="https://skillicons.dev/icons?i=django" alt="Django" width="45" height="45" />
+        <img src="./assets/icons/django.svg" alt="Django" width="44" height="44" />
       <br>Django
     </td>
     <td align="center" width="65">
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/openapi/openapi-original.svg" alt="Rest API" width="45" height="45" />
+        <img src="./assets/icons/restapi.svg" alt="Rest API" width="44" height="44" />
       <br>Rest API
     </td>
     <td align="center" width="65">
-        <img src="https://skillicons.dev/icons?i=docker" alt="Docker" width="45" height="45" />
+        <img src="./assets/icons/docker.svg" alt="Docker" width="44" height="44" />
       <br>Docker
     </td>
     <td align="center" width="65">
-        <img src="https://skillicons.dev/icons?i=nginx" alt="Nginx" width="40" height="40" />
+        <img src="./assets/icons/nginx.svg" alt="Nginx" width="44" height="44" />
       <br>Nginx
     </td>
   </tr>
   <tr>
     <td align="center" width="65">
-        <img src="https://skillicons.dev/icons?i=bash" width="32" height="32" alt="Bash" />
+        <img src="./assets/icons/bash.svg" alt="Bash" width="44" height="44" />
       <br>Bash
     </td>
     <td align="center" width="65">
-        <img src="https://skillicons.dev/icons?i=html" width="32" height="32" alt="HTML" />
+        <img src="./assets/icons/html.svg" alt="HTML" width="44" height="44" />
       <br>HTML
     </td>
     <td align="center" width="65">
-        <img src="https://skillicons.dev/icons?i=css" width="32" height="32" alt="CSS" />
+        <img src="./assets/icons/css.svg" alt="CSS" width="44" height="44" />
       <br>CSS
     </td>
     <td align="center" width="65">
-        <img src="https://skillicons.dev/icons?i=postgres" width="32" height="32" alt="PostgreSQL" />
+        <img src="./assets/icons/postgres.svg" alt="PostgreSQL" width="44" height="44" />
       <br>PostgreSQL
     </td>
     <td align="center" width="65">
-        <img src="https://skillicons.dev/icons?i=fastapi" width="32" height="32" alt="FastAPI" />
+        <img src="./assets/icons/fastapi.svg" alt="FastAPI" width="44" height="44" />
       <br>FastAPI
     </td>
     <td align="center" width="65">
-        <img src="https://skillicons.dev/icons?i=flask" width="32" height="32" alt="Flask" />
+        <img src="./assets/icons/flask.svg" alt="Flask" width="44" height="44" />
       <br>Flask
     </td>
     <td align="center" width="65">
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" width="32" height="32" alt="SQL" />
+        <img src="./assets/icons/mysql.svg" alt="SQL" width="44" height="44" />
       <br>SQL
     </td>
   </tr>
@@ -100,8 +99,7 @@
 
 </div>
 
----
-
+<img src="./assets/divider.svg" width="100%" alt="" />
 <!-- HTB + THM BADGES + LEETCODE STACKED -->
 ## 🌐 My Activity on Other Platforms
 
@@ -124,8 +122,7 @@
 
 </div>
 
----
-
+<img src="./assets/divider.svg" width="100%" alt="" />
 <!-- ABOUT ME -->
 ## About Me
 
@@ -152,8 +149,7 @@ You can find my writeups in the Social Links section.Feel free to reach out to m
 
 
 
----
-
+<img src="./assets/divider.svg" width="100%" alt="" />
 <!-- SOCIAL LINKS -->
 ## Social Links
 
@@ -162,14 +158,13 @@ You can find my writeups in the Social Links section.Feel free to reach out to m
 <a href="https://www.linkedin.com/in/shreyas-d-r-934640292/" target="_blank">
   <img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" width="28" height="28" />
 </a>
-<a href="https://voidbenderswriteups.hashnode.dev/" target="_blank">
-  <img src="https://cdn.hashnode.com/res/hashnode/image/upload/v1611902473383/CDyAuTy75.png" alt="Hashnode" width="28" height="28" />
+<a href="https://writeups.voidbender.com" target="_blank">
+  <img src="https://cdn.hashnode.com/res/hashnode/image/upload/v1611902473383/CDyAuTy75.png" alt="Writeups" width="28" height="28" />
 </a>
 
 </div>
 
----
-
+<img src="./assets/divider.svg" width="100%" alt="" />
 <!-- GITHUB ACTIVITY -->
 <!-- MOST USED LANGUAGES -->
 
@@ -181,9 +176,8 @@ You can find my writeups in the Social Links section.Feel free to reach out to m
 
 
 
---------------------------
-
-<!-- ENDING GIF -->
+<img src="./assets/divider.svg" width="100%" alt="" />
+<!-- TECH MARQUEE -->
 <div align="center">
-  <img src="https://raw.githubusercontent.com/ShreyasDr71/ShreyasDr71/main/end.gif" alt="Thanks for visiting!" width="80%" height="150"/>
+  <img src="./assets/marquee.svg" alt="Tech stack" width="100%" />
 </div>
