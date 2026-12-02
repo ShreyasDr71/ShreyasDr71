@@ -4,35 +4,35 @@
 <text x="25" y="35" class="t">Most Used Languages</text>
 <clipPath id="c"><rect x="25" y="55" width="350" height="8" rx="5"/></clipPath>
 <g clip-path="url(#c)">
-<rect x="25.00" y="55" width="108.16" height="8" fill="#3572A5"/>
-<rect x="132.66" y="55" width="87.71" height="8" fill="#3178c6"/>
-<rect x="219.87" y="55" width="44.88" height="8" fill="#f1e05a"/>
-<rect x="264.25" y="55" width="33.16" height="8" fill="#e34c26"/>
-<rect x="296.91" y="55" width="19.50" height="8" fill="#663399"/>
-<rect x="315.91" y="55" width="17.07" height="8" fill="#000080"/>
-<rect x="332.47" y="55" width="12.39" height="8" fill="#00ADD8"/>
-<rect x="344.36" y="55" width="11.05" height="8" fill="#f34b7d"/>
-<rect x="354.91" y="55" width="10.73" height="8" fill="#89e051"/>
-<rect x="365.13" y="55" width="10.37" height="8" fill="#DA5B0B"/>
+<rect x="25.00" y="55" width="84.03" height="8" fill="#3572A5"/>
+<rect x="108.53" y="55" width="81.18" height="8" fill="#00ADD8"/>
+<rect x="189.21" y="55" width="65.33" height="8" fill="#3178c6"/>
+<rect x="254.04" y="55" width="42.98" height="8" fill="#f1e05a"/>
+<rect x="296.52" y="55" width="24.85" height="8" fill="#e34c26"/>
+<rect x="320.87" y="55" width="17.14" height="8" fill="#663399"/>
+<rect x="337.51" y="55" width="12.81" height="8" fill="#000080"/>
+<rect x="349.82" y="55" width="10.50" height="8" fill="#89e051"/>
+<rect x="359.83" y="55" width="8.34" height="8" fill="#f34b7d"/>
+<rect x="367.67" y="55" width="7.83" height="8" fill="#DA5B0B"/>
 </g>
 <circle cx="30.0" cy="86" r="5" fill="#3572A5"/>
-<text x="41.0" y="90" class="l">Python 30.76%</text>
-<circle cx="205.0" cy="86" r="5" fill="#3178c6"/>
-<text x="216.0" y="90" class="l">TypeScript 24.92%</text>
-<circle cx="30.0" cy="111" r="5" fill="#f1e05a"/>
-<text x="41.0" y="115" class="l">JavaScript 12.68%</text>
-<circle cx="205.0" cy="111" r="5" fill="#e34c26"/>
-<text x="216.0" y="115" class="l">HTML 9.33%</text>
-<circle cx="30.0" cy="136" r="5" fill="#663399"/>
-<text x="41.0" y="140" class="l">CSS 5.43%</text>
-<circle cx="205.0" cy="136" r="5" fill="#000080"/>
-<text x="216.0" y="140" class="l">Lua 4.73%</text>
-<circle cx="30.0" cy="161" r="5" fill="#00ADD8"/>
-<text x="41.0" y="165" class="l">Go 3.40%</text>
-<circle cx="205.0" cy="161" r="5" fill="#f34b7d"/>
-<text x="216.0" y="165" class="l">C++ 3.01%</text>
-<circle cx="30.0" cy="186" r="5" fill="#89e051"/>
-<text x="41.0" y="190" class="l">Shell 2.92%</text>
+<text x="41.0" y="90" class="l">Python 23.87%</text>
+<circle cx="205.0" cy="86" r="5" fill="#00ADD8"/>
+<text x="216.0" y="90" class="l">Go 23.05%</text>
+<circle cx="30.0" cy="111" r="5" fill="#3178c6"/>
+<text x="41.0" y="115" class="l">TypeScript 18.52%</text>
+<circle cx="205.0" cy="111" r="5" fill="#f1e05a"/>
+<text x="216.0" y="115" class="l">JavaScript 12.14%</text>
+<circle cx="30.0" cy="136" r="5" fill="#e34c26"/>
+<text x="41.0" y="140" class="l">HTML 6.96%</text>
+<circle cx="205.0" cy="136" r="5" fill="#663399"/>
+<text x="216.0" y="140" class="l">CSS 4.75%</text>
+<circle cx="30.0" cy="161" r="5" fill="#000080"/>
+<text x="41.0" y="165" class="l">Lua 3.52%</text>
+<circle cx="205.0" cy="161" r="5" fill="#89e051"/>
+<text x="216.0" y="165" class="l">Shell 2.86%</text>
+<circle cx="30.0" cy="186" r="5" fill="#f34b7d"/>
+<text x="41.0" y="190" class="l">C++ 2.24%</text>
 <circle cx="205.0" cy="186" r="5" fill="#DA5B0B"/>
-<text x="216.0" y="190" class="l">Jupyter Notebook 2.82%</text>
+<text x="216.0" y="190" class="l">Jupyter Notebook 2.10%</text>
 </svg>
